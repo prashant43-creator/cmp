@@ -1,0 +1,35 @@
+{
+  "name": "@prashantshinde/cmp",
+  "version": "1.0.0",
+  "main": "dist/app.js",
+  "types" : "dist/app.d.ts",
+  "bin" : {
+    "cmp" : "dist/app.js"
+  },
+  "scripts": {
+    "dev": "ts-node-dev --transpile-only src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "inquirer": "^12.6.3",
+    "mongoose": "^8.16.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^24.0.7",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.8.3"
+  }
+}
